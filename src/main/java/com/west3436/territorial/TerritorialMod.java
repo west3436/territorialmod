@@ -38,7 +38,7 @@ import org.slf4j.Logger;
  * integration with other mods.</p>
  *
  * @author west3436
- * @version 1.0.0
+ * @version 1.1.1
  */
 // The value here should match an entry in the META-INF/mods.toml file
 @Mod(TerritorialMod.MODID)
